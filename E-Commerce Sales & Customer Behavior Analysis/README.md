@@ -17,7 +17,7 @@ An end-to-end Exploratory Data Analysis (EDA) of over 540,000 international tran
 
 ## 📁 Repository Structure
 
-```text
+
 ecommerce_retail_eda/
 ├── data/
 │   ├── raw/                       # Original UCI dataset (Online Retail.xlsx / CSV)
